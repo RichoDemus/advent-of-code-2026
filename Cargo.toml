@@ -12,7 +12,7 @@ categories = ["games"]
 [dependencies]
 aoc-runner = "0.3"
 aoc-runner-derive = "0.3"
-syn = "3"
+
 #aoc-runner = { version = "0.3" , path = "../../cargo-aoc/aoc-runner"}
 #aoc-runner-derive = { version = "0.3" , path = "../../cargo-aoc/aoc-runner-derive"}
 #itertools = "0.14"

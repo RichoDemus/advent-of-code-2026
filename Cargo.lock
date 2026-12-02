@@ -8,7 +8,6 @@ version = "0.1.0"
 dependencies = [
  "aoc-runner",
  "aoc-runner-derive",
- "syn 3.0.10",
 ]
 
 [[package]]
